@@ -93,7 +93,7 @@ function handleSubmit(): void {
 
 <style scoped>
 .result {
-  width: min(92vw, 560px);
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 16px;

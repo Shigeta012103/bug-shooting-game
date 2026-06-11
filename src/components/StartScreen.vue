@@ -15,9 +15,12 @@ const emit = defineEmits<{ start: [] }>()
 <style scoped>
 .start {
   position: fixed;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 100%;
-  height: 100%;
+  max-width: var(--app-max-width);
   background-position: center top;
   background-size: cover;
   background-repeat: no-repeat;

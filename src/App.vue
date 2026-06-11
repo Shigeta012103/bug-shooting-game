@@ -22,6 +22,8 @@ const startCountdown = useStartCountdown()
 <style scoped>
 .app {
   width: 100%;
+  max-width: var(--app-max-width);
+  margin: 0 auto;
   display: flex;
   justify-content: center;
   padding: 20px;

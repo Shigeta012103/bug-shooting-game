@@ -116,9 +116,12 @@ onBeforeUnmount(() => {
 <style scoped>
 .board {
   position: fixed;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: 100%;
-  height: 100%;
+  max-width: var(--app-max-width);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -131,7 +134,7 @@ onBeforeUnmount(() => {
 .board__inner {
   position: relative;
   z-index: 1;
-  width: min(92vw, 560px);
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 18px;
